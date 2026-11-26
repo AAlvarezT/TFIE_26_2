@@ -9,7 +9,9 @@
 | `outputs/figuras/` | 13 gráficos exportados |
 | `outputs/tablas/` | 18 tablas CSV con resultados |
 | `the_box_analisis.R` | Script R original de referencia (no modificar) |
+| `the_box_analisis (5).R` | Fuente de verdad del informe final (bloques 21/22/25/26) |
 | `BD The Box Presentacion 30.08.xlsx` | Fuente de datos única (no modificar) |
+| `demo/` | App Shiny interactiva para sustentación (turnos y tallas) |
 
 ## Requisitos
 
@@ -29,6 +31,21 @@ Instalar con:
 ```bash
 pip install -r requirements.txt
 ```
+
+## Demo interactiva (Shiny)
+
+La demo está en `demo/` y abre en el caso de **Jockey Plaza** con dos pestañas:
+
+1. **Turnos de asesores** (bloques 21 y 25 del script R fuente).
+2. **Disponibilidad de tallas** (bloques 22 y 26).
+
+Desde la raíz del proyecto:
+
+```powershell
+& "C:\Program Files\R\R-4.4.1\bin\Rscript.exe" -e "shiny::runApp('demo', launch.browser = TRUE)"
+```
+
+> Si faltan bases internas de stock, la pestaña de tallas opera como **Caso precalculado del informe** (identificado en la interfaz), manteniendo interacción para la transferencia y reinicio del ejemplo.
 
 ## Ejecutar el notebook
 
